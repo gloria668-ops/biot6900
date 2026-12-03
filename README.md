@@ -2,6 +2,21 @@
 Name: Yuehua Deng
 ### Update Note
 The course assignment files have been updated and re-uploaded to GitHub, including revised notebooks, reports, and supporting documents.
+## Module 11 – Multimodal Fusion
+### Description
+This module focuses on five-year survival prediction in ovarian cancer using the TCGA-OV dataset. It compares single-modality models and three multimodal fusion strategies: early fusion, late fusion, and joint fusion.
+### Data Sources
+- Genomics: Gene expression data from UCSC Xena.
+- Imaging: Histopathological imaging features from imageFeatureTCGA.
+- Clinical: Age, FIGO stage, and survival data from UCSC Xena.
+### Methods
+- Patient matching and data preprocessing
+- PCA dimensionality reduction
+- Single-modality and multimodal prediction
+- Subgroup analysis
+- Missing modality analysis
+### Results
+The imaging-only model achieved the highest AUC (0.65). Late fusion performed best among the three fusion strategies (AUC = 0.52). Multimodal fusion did not improve performance compared with the best single-modality model. The small sample size was a major limitation of this study.
 ## Module 10 Assignment
 ### Description
 Fine-tune DenseNet121 on PathMNIST normal and tumour tissue images. Test whether a grey square becomes a shortcut using Grad-CAM, occlusion, and a clean control.
