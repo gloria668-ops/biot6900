@@ -2,6 +2,26 @@
 Name: Yuehua Deng
 ### Update Note
 The course assignment files have been updated and re-uploaded to GitHub, including revised notebooks, reports, and supporting documents.
+# Module 12 – Clinical Trial Design
+### Disease:
+Ovarian Cancer (OV)
+## Description
+This project focuses on ovarian cancer clinical trial design, including survival analysis, sample size calculation, trial feasibility, enrollment simulation, and sensitivity analysis.
+## Data
+- TCGA-OV clinical survival data.
+- RNA-seq expression data from UCSC Xena.
+- 15 candidate genes identified in Portfolio Part I.
+- Clinical trial records from ClinicalTrials.gov.
+- `data/cohort.csv`: Final cohort of 420 patients with 261 death events.
+- `ctgov_cache.csv`: Retrieved clinical trial records.
+## Results
+- Log-rank test: p = 0.22.
+- Required sample size: 772 patients.
+- Proposed clinical trial sites: 30.
+- Median enrollment time: 25.8 months.
+## Note: 
+All code cells ran successfully. Treatment interaction analysis was not performed due to the lack of treatment data.
+
 ## Module 11 – Multimodal Fusion
 ### Description
 This module focuses on five-year survival prediction in ovarian cancer using the TCGA-OV dataset. It compares single-modality models and three multimodal fusion strategies: early fusion, late fusion, and joint fusion.
