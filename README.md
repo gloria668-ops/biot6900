@@ -1,8 +1,10 @@
 # BIOT 6900 coursework
 Name: Yuehua Deng
+## Capstone Project
+See the [Capstone README](./capstone/README.md) for the project overview, data sources, dependencies, and reproducibility instructions.
 ### Update Note
 The course assignment files have been updated and re-uploaded to GitHub, including revised notebooks, reports, and supporting documents.
-# Module 12 – Clinical Trial Design
+## Module 12 – Clinical Trial Design
 ### Disease:
 Ovarian Cancer (OV)
 ## Description
