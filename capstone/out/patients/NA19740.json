@@ -1,0 +1,347 @@
+{
+  "patient_id": "NA19740",
+  "schema_version": "1.0.0",
+  "super_population": "AMR",
+  "population": "MXL",
+  "synthetic_genotype": false,
+  "gene_calls": [
+    {
+      "gene": "ABCG2",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CACNA1S",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CFTR",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CYP2B6",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CYP2C19",
+      "diplotype": "*1/*1",
+      "call_type": "metabolizer",
+      "phenotype": "Normal Metabolizer",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CYP2C9",
+      "diplotype": "*1/*1",
+      "call_type": "metabolizer",
+      "phenotype": "Normal Metabolizer",
+      "activity_score": 2.0,
+      "missing_positions": [],
+      "warnings": [
+        "The CYP2C9 *1 allele assignment is characterized by the absence of variants at the positions that are included in the underlying allele definitions either because the position is reference or missing."
+      ],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CYP2D6",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CYP3A4",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CYP3A5",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CYP4F2",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "DPYD",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "consequence",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "G6PD",
+      "diplotype": "Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "HLA-A",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "consequence",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "HLA-B",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "consequence",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "IFNL3",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "consequence",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "MT-RNR1",
+      "diplotype": "Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "NAT2",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "NUDT15",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "RYR1",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "SLCO1B1",
+      "diplotype": "*1/*1",
+      "call_type": "consequence",
+      "phenotype": "Normal Sensitivity",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [
+        "The SLCO1B1 genotype (star nomenclature) will be displayed if determinable with the provided VCF based on the SLCO1B1 star allele definition published by CPIC and recommendations are provided based on the genotype.<br><br>In case no genotype can be determined, recommendations are based on the rs4149056 genotype alone as per guideline. The minor C allele at rs4149056 defines SLCO1B1*5.",
+        "The SLCO1B1 *1 allele assignment is characterized by the absence of variants at the positions that are included in the underlying allele definitions either because the position is reference or missing."
+      ],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "TPMT",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "UGT1A1",
+      "diplotype": "*1/*1",
+      "call_type": "metabolizer",
+      "phenotype": "Normal Metabolizer",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [
+        "Some alleles in UGT1A1 are distinguished by a repeat sequence; some genotyping technologies may not accurately call the repeat.",
+        "The UGT1A1 *1 allele assignment is characterized by the absence of variants at the positions that are included in the underlying allele definitions either because the position is reference or missing."
+      ],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "VKORC1",
+      "diplotype": "rs9923231variant(T)/rs9923231variant(T)",
+      "call_type": "consequence",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [
+        "The VKORC1 gene is on the negative chromosomal strand, all genotype calls for VKORC1 in this report refer to the positive chromosomal strand.  Therefore, genotype calls are complemented from gene bases."
+      ],
+      "source": "pharmcat"
+    },
+    {
+      "gene": "CYP2C8",
+      "diplotype": "Unknown/Unknown",
+      "call_type": "metabolizer",
+      "phenotype": "Indeterminate",
+      "activity_score": null,
+      "missing_positions": [],
+      "warnings": [
+        "gene not present in PharmCAT report"
+      ],
+      "source": "pharmcat"
+    }
+  ],
+  "tumour_markers": [
+    {
+      "marker": "BRCA1",
+      "state": "Negative",
+      "variant": null,
+      "clinvar_significance": null,
+      "cadd_phred": null,
+      "revel": null,
+      "alphamissense": null,
+      "notes": null,
+      "source": "tcga-ov composite profile"
+    },
+    {
+      "marker": "BRCA2",
+      "state": "Negative",
+      "variant": null,
+      "clinvar_significance": null,
+      "cadd_phred": null,
+      "revel": null,
+      "alphamissense": null,
+      "notes": null,
+      "source": "tcga-ov composite profile"
+    },
+    {
+      "marker": "HRD",
+      "state": "Negative",
+      "variant": null,
+      "clinvar_significance": null,
+      "cadd_phred": null,
+      "revel": null,
+      "alphamissense": null,
+      "notes": "Composite signature, not a single variant. Derived from LOH, telomeric imbalance and large-scale transitions.",
+      "source": "tcga-ov composite profile"
+    },
+    {
+      "marker": "FGFR2",
+      "state": "Negative",
+      "variant": null,
+      "clinvar_significance": null,
+      "cadd_phred": null,
+      "revel": null,
+      "alphamissense": null,
+      "notes": null,
+      "source": "tcga-ov composite profile"
+    },
+    {
+      "marker": "PGR",
+      "state": "Negative",
+      "variant": null,
+      "clinvar_significance": null,
+      "cadd_phred": null,
+      "revel": null,
+      "alphamissense": null,
+      "notes": null,
+      "source": "tcga-ov composite profile"
+    },
+    {
+      "marker": "BCHE",
+      "state": "Negative",
+      "variant": null,
+      "clinvar_significance": null,
+      "cadd_phred": null,
+      "revel": null,
+      "alphamissense": null,
+      "notes": null,
+      "source": "tcga-ov composite profile"
+    },
+    {
+      "marker": "GREB1",
+      "state": "Negative",
+      "variant": null,
+      "clinvar_significance": null,
+      "cadd_phred": null,
+      "revel": null,
+      "alphamissense": null,
+      "notes": null,
+      "source": "tcga-ov composite profile"
+    }
+  ],
+  "provenance": {
+    "genotype_source": "1000 Genomes Phase 3 (GRCh38)",
+    "caller": "PharmCAT",
+    "cohort_seed": 20261203,
+    "tumour_marker_source": "composite TCGA-OV profile",
+    "tumour_markers_synthetic": true
+  }
+}
